@@ -1,0 +1,55 @@
+
+Step 1: Download the JDK
+Go to the official Oracle website: Download Java JDK
+
+Select Windows.
+
+Click the link next to x64 Installer (it will end in .exe).
+
+Once downloaded, run the installer.
+
+Click Next > Next > Close.
+
+Note down the path where it installed (usually C:\Program Files\Java\jdk-21...).
+
+Step 2: Set Environment Variables (Crucial Step)
+This is the step most students forget. If you don't do this, the command javac will not work in your terminal.
+
+Press the Windows Key and search for "Env".
+
+Click on "Edit the system environment variables".
+
+Click the "Environment Variables" button at the bottom right.
+
+Set JAVA_HOME:
+
+Under System Variables (bottom box), click New.
+
+Variable name: JAVA_HOME
+
+Variable value: Paste the path from Step 1 (e.g., C:\Program Files\Java\jdk-21).
+
+Click OK.
+
+Update Path:
+
+Still in System Variables, find the variable named Path and select it.
+
+Click Edit.
+
+Click New and type: %JAVA_HOME%\bin
+
+Click OK on all windows to close them.
+
+Step 3: Verify Installation
+To confirm everything is working for your practical:
+
+Open Command Prompt (cmd).
+
+Type: java -version
+
+Output: Should show "java version 21..."
+
+Type: javac -version
+
+Output: Should show "javac 21..."
